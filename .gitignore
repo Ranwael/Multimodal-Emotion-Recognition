@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets and trained models
+datasets/
+saved_models/
+models/
+checkpoints/
+*.safetensors
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+credentials.json
+service_account*.json
+
+# Generated outputs
+outputs/
+results/
+logs/
+runs/
+wandb/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

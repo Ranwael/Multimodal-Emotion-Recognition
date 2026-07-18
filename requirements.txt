@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+torch
+transformers
+tensorflow
+librosa
+soundfile
+tqdm
+datasets
